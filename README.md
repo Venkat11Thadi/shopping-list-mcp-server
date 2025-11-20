@@ -1,4 +1,4 @@
-# LangGraph FastAPI MCP Server Demo
+# Shopping List MCP Server
 
 This is a sample project that turns a shopping list FastAPI app into an MCP server and connects a LangGraph based chatbot to the MCP server so that it can manage the user's shopping list via chat.
 
@@ -73,6 +73,3 @@ Try these example queries in the chatbot:
 - **FastAPI**: For the MCP server
 - **SQLAlchemy**: For database operations
 
-## License
-
-This project is open source and available under the MIT License.
